@@ -22,6 +22,27 @@
             }
         }
     </script>
+     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap');
+        body { font-family: 'Inter', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        .bar-transition { transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+
+        /* Scrollbar delgado para las columnas del presupuestador */
+        .scrollbar-thin { scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent; }
+        .scrollbar-thin::-webkit-scrollbar { width: 4px; }
+        .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+        .scrollbar-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        .scrollbar-thin::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: white !important; color: black !important; }
+            #view-presupuesto.print-active { display: grid !important; }
+            #view-memoria.print-active { display: block !important; }
+            #view-presupuesto:not(.print-active) { display: none !important; }
+            #view-memoria:not(.print-active) { display: none !important; }
+        }
+    </style>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap');
         body { font-family: 'Inter', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
